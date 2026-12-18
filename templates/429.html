@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Too Many Requests</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <h1>Too Many Requests</h1>
+        <p>You have made too many attempts. Please try again later.</p>
+        <a href="{{ url_for('login') }}">Return to Login</a>
+    </main>
+</body>
+</html>

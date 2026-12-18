@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Secure Authentication Lab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <h1>Secure Authentication Lab</h1>
+        <p>Explore a secure local authentication system.</p>
+
+        {% for message in get_flashed_messages() %}
+            <p class="message">{{ message }}</p>
+        {% endfor %}
+
+        <a class="button" href="{{ url_for('register') }}">Create Account</a>
+        <a class="button secondary" href="{{ url_for('login') }}">Login</a>
+    </main>
+</body>
+</html>
+
